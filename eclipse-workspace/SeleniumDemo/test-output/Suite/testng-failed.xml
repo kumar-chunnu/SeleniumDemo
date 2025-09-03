@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" parallel="tests" name="safariTest(failed)">
+    <parameter name="browser" value="safari"/>
+    <classes>
+      <class name="practiceWorksheet.ParamTesting">
+        <methods>
+          <include name="testTitle"/>
+          <include name="setup"/>
+          <include name="testLogin"/>
+          <include name="tearDown"/>
+          <include name="testLogo"/>
+        </methods>
+      </class> <!-- practiceWorksheet.ParamTesting -->
+    </classes>
+  </test> <!-- safariTest(failed) -->
+</suite> <!-- Failed suite [Suite] -->

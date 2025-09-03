@@ -1,0 +1,39 @@
+
+How to capture screenshot
+-------------
+1.full page            --->getScreenshotAs(OutputType.FILE)
+2.specific area of page
+3.web element
+
+ChromeOptions
+EdgeOptions
+FireFoxOptions
+
+1.ChromeOptions
+-----
+> Headless testing
+ChromeOptions options=new ChromeOptions();-- use this syntax before creating webdriver obj.
+options.addArguments("--headless=new");
+
+Advantage
+------
+i)we can do multiple task(since execution happened backend)
+II)faster execution
+
+DIS Advantage
+-------
+i)user can't see the actions on the page,so he can't understand flow/functionality of the test.
+
+2)SSL(secure shocket layer)
+-------------
+ChromeOptions options=new ChromeOptions();
+options.setAcceptInsecureCert("true"); -------use this syntax before creating webdriver obj.
+---website is expired.badssl.com
+
+3)Disable automated msg from screen
+---------
+ChromeOptions options=new ChromeOptions();---use this syntax before creating webdriver obj.
+options.setExperimentalOption("excludeSwitches",new String[]{"enable-automation"});
+
+
+

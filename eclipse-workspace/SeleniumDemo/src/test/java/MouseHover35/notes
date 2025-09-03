@@ -1,0 +1,17 @@
+ mouse actions--
+ mouse hover--moveToElement(Element)
+ right click--contextClick(Element)
+ double click--doubleClick(element)
+ drag & drop--dragAndDrop(source, destination)
+ 			--dragAndDropBy(WebElement source, int xOffset, int yOffset)--slide bar
+ 			
+ build()-- create an action
+ perform()--perform an action
+ 
+ Actions object we have to create
+ Actions--class, will be use to perform mouse actions
+ Action--interface, will be use to store created actions.
+ 
+ getAttribute("attribute")--return value of attribute
+ getText()--return inner text of the webElement
+ 
